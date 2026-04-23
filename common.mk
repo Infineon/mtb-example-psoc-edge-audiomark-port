@@ -7,7 +7,7 @@
 #
 ################################################################################
 # \copyright
-# (c) 2025, Infineon Technologies AG, or an affiliate of Infineon
+# (c) 2025-2026, Infineon Technologies AG, or an affiliate of Infineon
 # Technologies AG.  SPDX-License-Identifier: Apache-2.0
 # 
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -51,11 +51,6 @@ endif
 
 MTB_SUPPORTED_TOOLCHAINS?=LLVM_ARM ARM
 
-ifeq ($(TOOLCHAIN),GCC_ARM)
-$(error This Code example supports only Arm and LLVM compilers)
-endif
-
-
 # Default build configuration. Options include:
 #
 # Debug -- build with minimal optimizations, focus on debugging.
@@ -65,6 +60,10 @@ endif
 # If CONFIG is manually edited, ensure to update or regenerate 
 # launch configurations for your IDE.
 CONFIG=Custom
+
+ifneq ($(CONFIG),Custom)
+$(error This code example supports only the "Custom" CONFIG option)
+endif
 
 # Config file for postbuild sign and merge operations.
 # NOTE: Check the JSON file for the command parameters

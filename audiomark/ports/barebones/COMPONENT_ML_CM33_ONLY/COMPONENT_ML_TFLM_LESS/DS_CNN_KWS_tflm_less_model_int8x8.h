@@ -1,6 +1,6 @@
 // This file is generated. Do not edit.
-// Generated on: 15.04.2025 12:22:56
-// Build version: 3.0.0.14704
+// Generated on: 13.04.2026 07:16:32
+// Build version: 3.3.0.16431
 
 #ifndef DS_CNN_KWS_GEN_H
 #define DS_CNN_KWS_GEN_H
@@ -12,7 +12,7 @@ extern "C" {
 #endif  // __cplusplus
 
 #define DS_CNN_KWS_MODEL_CONST_DATA_SIZE 36624
-#define DS_CNN_KWS_MODEL_INIT_DATA_SIZE 5712
+#define DS_CNN_KWS_MODEL_INIT_DATA_SIZE 5720
 #define DS_CNN_KWS_MODEL_UNINIT_DATA_SIZE 17628
 
 

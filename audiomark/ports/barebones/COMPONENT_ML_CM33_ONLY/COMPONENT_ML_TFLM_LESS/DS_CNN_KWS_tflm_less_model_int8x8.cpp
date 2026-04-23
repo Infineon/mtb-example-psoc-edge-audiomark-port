@@ -1,6 +1,6 @@
 // This file is generated. Do not edit.
-// Generated on: 15.04.2025 12:22:56
-// Build version: 3.0.0.14704
+// Generated on: 13.04.2026 07:16:31
+// Build version: 3.3.0.16431
 
 #include "tensorflow/lite/c/builtin_op_data.h"
 #include "tensorflow/lite/c/common.h"
@@ -1525,7 +1525,7 @@ constexpr int32_t *DS_CNN_KWS_op_user_data0_per_channel_output_multiplier = null
 constexpr int32_t *DS_CNN_KWS_op_user_data0_per_channel_output_shift = nullptr;
 constexpr int32_t *DS_CNN_KWS_op_user_data0_kernel_sums = nullptr;
 OpData DS_CNN_KWS_op_user_data[] = {
-  {{1551937682, -8, -128, 127, -1, -128, 0, 57, 0}, DS_CNN_KWS_op_user_data0_per_channel_output_multiplier, DS_CNN_KWS_op_user_data0_per_channel_output_shift, -1, DS_CNN_KWS_op_user_data0_kernel_sums, 1, 64, 12, nullptr, -1, -1, EvalQuantizedInt8}
+  {{1551937682, -8, -128, 127, -1, -128, 0, 57, 0, DS_CNN_KWS_op_user_data0_per_channel_output_multiplier, DS_CNN_KWS_op_user_data0_per_channel_output_shift, false}, -1, -1, DS_CNN_KWS_op_user_data0_kernel_sums, 1, 64, 12, nullptr, -1, -1, EvalQuantizedInt8}
 };
 } // namespace fully_connected
 

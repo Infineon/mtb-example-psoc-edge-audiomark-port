@@ -1,6 +1,6 @@
 # PSOC&trade; Edge MCU: Audio Benchmarking
 
-This code example demonstrates how to run audio benchmarking on the PSOC&trade; Edge MCU. The PSOC&trade; Edge MCU audio benchmarking is based upon the EEMBC AudioMark&trade; benchmarking software. AudioMark&trade; is a trademark of EEMBC. The AudioMark&trade; benchmarking software has been modified by porting the software to run on the PSOC&trade; Edge MCU. For information  about this benchmarking, see [this website](https://www.eembc.org/audiomark/). Note that the scores generated in this code example were not reviewed by the EEMBC, therefore is not an official AudioMark&trade; score.
+This code example demonstrates how to run audio benchmarking on the PSOC&trade; Edge MCU. The PSOC&trade; Edge MCU audio benchmarking is based upon the EEMBC AudioMark&trade; benchmarking software. AudioMark&trade; is a trademark of EEMBC, now part of SPEC Embedded Group. The AudioMark&trade; benchmarking software has been modified by porting the software to run on the PSOC&trade; Edge MCU. For information  about this benchmarking, see [this website](https://www.eembc.org/audiomark/). Note that the scores generated in this code example were not reviewed by the EEMBC, therefore is not an official AudioMark&trade; score.
 
 You can choose to run the AudioMark on CM33 or CM55 cores, and if a neural processing unit (NPU) should be used.
 
@@ -8,7 +8,7 @@ This code example has a three project structure: CM33 secure, CM33 non-secure, a
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-psoc-edge-audiomark-port)
 
-[Provide feedback on this code example.](https://cypress.co1.qualtrics.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDE2NjEiLCJTcGVjIE51bWJlciI6IjAwMi00MTY2MSIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBBdWRpbyBCZW5jaG1hcmtpbmciLCJyaWQiOiJyb2RvbGZvIGxvc3NpbyIsIkRvYyB2ZXJzaW9uIjoiMS4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiSUNXIiwiRG9jIEZhbWlseSI6IlBTT0MifQ==)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDE2NjEiLCJTcGVjIE51bWJlciI6IjAwMi00MTY2MSIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IEVkZ2UgTUNVOiBBdWRpbyBCZW5jaG1hcmtpbmciLCJyaWQiOiJyb2RvbGZvLmxvc3Npb0BpbmZpbmVvbi5jb20iLCJEb2MgdmVyc2lvbiI6IjEuMS4wIiwiRG9jIExhbmd1YWdlIjoiRW5nbGlzaCIsIkRvYyBEaXZpc2lvbiI6Ik1DRCIsIkRvYyBCVSI6IklDVyIsIkRvYyBGYW1pbHkiOiJQU09DIn0=)
 
 See the [Design and implementation](docs/design_and_implementation.md) for the functional description of this code example.
 
@@ -28,7 +28,9 @@ See the [Design and implementation](docs/design_and_implementation.md) for the f
 - Arm&reg; Compiler v6.22 (`ARM`) – Default value of `TOOLCHAIN`
 - LLVM Embedded Toolchain for Arm&reg; v19.1.5 (`LLVM_ARM`)
 
-> **Note** GCC is not in the list because it does not support some of the Helium extensions used in this code example
+> **Note**
+> - GCC_ARM is not in the supported list because it does not support some of the Helium extensions used in this code example.
+> - This code example currently does not support benchmarking in this combination in ARM compiler - `ENGINE_TYPE=NPU BENCHMARK_CPU=cm55 CM55_HEAP=dtcm CM55_HELIUM=false`.
 
 ## Supported kits (make variable 'TARGET')
 
@@ -115,6 +117,7 @@ Document title: *CE241661* – *PSOC&trade; Edge MCU: Audio Benchmarking*
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
+ 1.1.0   | Updated TFLM_LESS model files <br> Added error message when attempting to change build config mode
 <br>
 
 
