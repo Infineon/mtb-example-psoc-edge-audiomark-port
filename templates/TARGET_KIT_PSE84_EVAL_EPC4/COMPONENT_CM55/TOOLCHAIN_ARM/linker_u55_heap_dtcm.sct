@@ -107,19 +107,27 @@ LR_XIP_PORT0 (CYMEM_CM55_0_m55_nvm_sel_START + MCUBOOT_HEADER_SIZE) (CYMEM_CM55_
     *cy_worker_thread.* (+RO)
     *cmsis*.* (+RO)
 
-    arm_cfft*.o (+RO-CODE)
-    arm_rfft*.o (+RO-CODE)
+    arm_cfft_f32.o (+RO-CODE)
+    arm_cfft_radix8_f32.o (+RO-CODE)
+    arm_rfft_fast_f32.o (+RO-CODE)
+  
     arm_cmplx*.o (+RO-CODE)
-    arm_*f32.o (+RO-CODE)
     arm_*float*.o (+RO-CODE)
+    arm_add*.o (+RO-CODE)
+    arm_vlog*.o (+RO-CODE)
+    arm_mult*.o (+RO-CODE)
+    arm_sub*.o (+RO-CODE)
+    arm_offset*.o (+RO-CODE)
+    arm_dot_prod*.o (+RO-CODE)
+    arm_power*.o (+RO-CODE)
+
 
     preprocess*.o (+RO)
     ee_*.o (+RO)
     filterbank.o (+RO)
-    mdf.o (+RO)
-    fftwrap.o (+RO)
+    mdf.o (+RO-CODE)
+    fftwrap.o (+RO-CODE)
     th_api.o (+RO)
-    fclassify*.o (+RO)
     arm_common_tables.o (+RO)
   }
 

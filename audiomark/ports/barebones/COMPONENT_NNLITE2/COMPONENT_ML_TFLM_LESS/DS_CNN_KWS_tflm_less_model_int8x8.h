@@ -1,6 +1,6 @@
 // This file is generated. Do not edit.
-// Generated on: 13.04.2026 06:09:48
-// Build version: 3.3.0.16431
+// Generated on: 14.07.2026 11:35:26
+// Build version: 3.4.0.16924
 
 #ifndef DS_CNN_KWS_GEN_H
 #define DS_CNN_KWS_GEN_H
@@ -12,9 +12,10 @@ extern "C" {
 #endif  // __cplusplus
 
 #define DS_CNN_KWS_MODEL_CONST_DATA_SIZE 36624
-#define DS_CNN_KWS_MODEL_INIT_DATA_SIZE 3512
+#define DS_CNN_KWS_MODEL_INIT_DATA_SIZE 3496
 #define DS_CNN_KWS_MODEL_UNINIT_DATA_SIZE 17628
 
+#define DS_CNN_KWS_MODEL_ARENA_SIZE 16000
 
 // Sets up the model with init and prepare steps.
 TfLiteStatus DS_CNN_KWS_init();
