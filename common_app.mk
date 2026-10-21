@@ -47,3 +47,17 @@ CY_TOOLS_DIR=$(lastword $(sort $(wildcard $(CY_TOOLS_PATHS))))
 ifeq ($(CY_TOOLS_DIR),)
 $(error Unable to find any of the available CY_TOOLS_PATHS -- $(CY_TOOLS_PATHS))
 endif
+
+################################################################################
+# Dependency search fallbacks
+################################################################################
+
+# Ensure shared repo path variables are initialized before SEARCH_* fallbacks.
+# Project Makefiles can still override these later.
+CY_GETLIBS_SHARED_PATH?=../..
+CY_GETLIBS_SHARED_NAME?=mtb_shared
+
+# Keep SEARCH_* compatible with projects that switched from hardcoded paths.
+# ModusToolbox usually auto-defines these; fallback is used only when missing.
+SEARCH_audiomark?=$(CY_GETLIBS_SHARED_PATH)/$(CY_GETLIBS_SHARED_NAME)/eembc/audiomark
+SEARCH_cmsis?=$(firstword $(sort $(wildcard $(CY_GETLIBS_SHARED_PATH)/$(CY_GETLIBS_SHARED_NAME)/cmsis/release-v*)))

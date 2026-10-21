@@ -65,6 +65,8 @@ INCLUDE cymem_gnu_CM55_0.ld
  *   __data_start__
  *   __preinit_array_start
  *   __preinit_array_end
+ *   __bothinit_array_start
+ *   __bothinit_array_end
  *   __init_array_start
  *   __init_array_end
  *   __fini_array_start
@@ -279,6 +281,7 @@ SECTIONS
         *rredf.* (.rodata .rodata.*)
 
         /* Array of pointers to preinit functions */
+        PROVIDE_HIDDEN (__bothinit_array_start = .);
         PROVIDE_HIDDEN (__preinit_array_start = .);
 
         KEEP(*(.preinit_array))
@@ -294,6 +297,7 @@ SECTIONS
         KEEP(*(.init_array))
 
         PROVIDE_HIDDEN (__init_array_end = .);
+        PROVIDE_HIDDEN (__bothinit_array_end = .);
 
         . = ALIGN(4);
 

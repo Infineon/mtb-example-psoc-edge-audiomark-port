@@ -85,6 +85,7 @@ SOURCES+=
 INCLUDES+=
 
 INCLUDES+=$(SEARCH_cmsis)/COMPONENT_CMSIS_NN/Include
+INCLUDES+=$(SEARCH_cmsis)/COMPONENT_CMSIS_DSP/Include
 
 # Add additional defines to the build process (without a leading -D).
 DEFINES+=CY_RETARGET_IO_CONVERT_LF_TO_CRLF
@@ -111,8 +112,18 @@ ifeq (cm33, $(BENCHMARK_CPU))
 include ../audiomark.mk
 DEFINES+=BENCHMARK_CPU_CM33
 else
-CY_IGNORE+=../../mtb_shared/eembc/audiomark/main/
-CY_IGNORE+=../../mtb_shared/eembc/audiomark/main/ports/
+CY_IGNORE+=$(SEARCH_audiomark)/main
+CY_IGNORE+=$(SEARCH_audiomark)
+CY_IGNORE+=$(SEARCH_audiomark)/main/ports
+CY_IGNORE+=$(SEARCH_audiomark)/ports
+CY_IGNORE+=$(SEARCH_audiomark)/main/lib/speexdsp/doc
+CY_IGNORE+=$(SEARCH_audiomark)/lib/speexdsp/doc
+CY_IGNORE+=$(SEARCH_audiomark)/main/lib/speexdsp/libspeexdsp/sampleenc.c
+CY_IGNORE+=$(SEARCH_audiomark)/lib/speexdsp/libspeexdsp/sampleenc.c
+CY_IGNORE+=$(SEARCH_audiomark)/main/lib/speexdsp/libspeexdsp/sampledec.c
+CY_IGNORE+=$(SEARCH_audiomark)/lib/speexdsp/libspeexdsp/sampledec.c
+CY_IGNORE+=$(SEARCH_audiomark)/main/lib/speexdsp/libspeexdsp/filterbank_opt_helium.c
+CY_IGNORE+=$(SEARCH_audiomark)/lib/speexdsp/libspeexdsp/filterbank_opt_helium.c
 endif
 
 # Additional / custom C compiler flags.
